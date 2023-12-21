@@ -47,3 +47,52 @@
 
 ***
 
+8. Speaker Connector (CN24)
+<img width="298" alt="speaker_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/4aea72b7-2756-4b99-903b-0d2fd1ee3bc9">
+
+***
+
+9. RS232/485 Connector (JP2)
+<img width="362" alt="rs232-485_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/1fee057a-ae64-4e54-ae9e-0618b97cf3a8">
+
+***
+
+10. Reset Button (SW2)
+<img width="269" alt="reset_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/3c55cb19-574e-46b5-938e-e197f918803a">
+
+***
+
+11. Touch Connector (JP1)
+<img width="273" alt="touch_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/b9eaef29-2adb-4742-b386-c48919781cb6">
+
+***
+
+12. Type-C Connector for Download mode only (CN23)
+<img width="318" alt="type-c_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/1eb888d1-568f-4ff5-bcb2-255290bdab25">
+
+***
+
+13. WiFi Module Connector (CN27)
+<img width="328" alt="wifi_pin1" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/52c9130a-9765-47d7-8c9f-2e4e19ca84bf">
+<br>
+<img width="340" alt="wifi_pin2" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/e3028357-e4f3-4dee-aa07-10e7f4f022de">
+<br>
+<img width="335" alt="wifi_pin3" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/52a89aa0-5210-4d5d-821c-82c5acde1149">
+
+***
+
+14. DC Power Input Connector (CN26)
+Two pin terminal block
+<img width="258" alt="power_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/1e58ccad-9a39-4bd6-b48e-5dd01200a044">
+
+***
+
+15. LAN Connectors (CN19, CN20)
+<img width="284" alt="eth_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/45c8d0a6-f0df-4172-8b5b-5bceb08d826c">
+
+***
+
+16. RS232/422/485 Connector (CN25)
+<img width="316" alt="rs232-422-485_pin" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/eb827891-3efe-4b2a-9eda-1d77462c9d25">
+
+***
