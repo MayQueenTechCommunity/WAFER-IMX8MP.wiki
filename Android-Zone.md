@@ -1,11 +1,11 @@
-#### Source Code and Instruction
+#### Instruction
 
 * Partner's instruction
     * [Android 12](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/README_ANDROID_12.md)
     * [Android 13](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/README_ANDROID_13.md)
  
 ----
-#### Download Demo Image
+#### Demo Image
  
 |                         Version                         |                 Runtime Image                                  |
 | :----------------------------------------------------------: | :----------------------------------------------------------- |
