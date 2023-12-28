@@ -1,6 +1,6 @@
 #### Instruction
 
-* Partner's instruction
+* Setup instruction
     * [Kirkstone](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/README_YOCTO_4.0.md)
  
 ----
