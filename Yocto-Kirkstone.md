@@ -1,7 +1,6 @@
 # Yocto Kirkstone Instruction for the WAFER-IMX8MP
 
 ![](https://img.shields.io/badge/Release-v4.0-green.svg)
-![](https://img.shields.io/badge/Producer-IEI-green.svg)
 ![](https://img.shields.io/badge/License-GPL3.0-orange.svg)
 
 ****
