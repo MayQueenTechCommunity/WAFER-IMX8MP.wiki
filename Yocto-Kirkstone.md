@@ -1,7 +1,9 @@
-# Yocto Kirkstone Instruction for the WAFER-IMX8MP
+# Yocto Kirkstone Instruction for the PAZNER-PLUS
 
 ![](https://img.shields.io/badge/Release-v4.0-green.svg)
 ![](https://img.shields.io/badge/License-GPL3.0-orange.svg)
+
+Forked from IEI ARM Community github and did modification
 
 ****
 ## Software Specifications
