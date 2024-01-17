@@ -49,7 +49,7 @@ Waiting flashing progress until 100% and exit UUU tool, then reboot the board di
 ****
 ## Download the source code
 
-Contact sales contact window to get zip file of source code: <sales@ieiworld.com>, and prepare a development environment base on Ubuntu OS, 20.04 and 22.04 is recommended.
+Contact sales contact window to get zip file of source code: <sales@mayqueentech.com>, and prepare a development environment base on Ubuntu OS, 20.04 and 22.04 is recommended.
 
 
 ### Step 1
