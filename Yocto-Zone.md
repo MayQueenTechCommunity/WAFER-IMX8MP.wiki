@@ -1,7 +1,7 @@
 #### Instruction
 
 * Setup instruction
-    * [Kirkstone](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/README_YOCTO_4.0.md)
+    * [Kirkstone](https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/wiki/Yocto-Kirkstone)
  
 ----
 #### Demo Images
