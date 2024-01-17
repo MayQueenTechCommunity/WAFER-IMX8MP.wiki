@@ -155,7 +155,7 @@ Step 2. Checking OTA folder inside the release image zip file, should be contain
 Step 3. Run the script, it will push OTA upgrade file to the target device.
 Step 4. Click to run SystemUpdaterSample on the target
 
-<img width="640" alt="ota-1" src="https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/2ab45341-16b7-42e4-b629-0d3e13a9ddf1">
+![ota-1](https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/assets/37318315/2ab45341-16b7-42e4-b629-0d3e13a9ddf1)
 
 Step 5. If everything described above gets executed correctly, you'll see as follows:
 
