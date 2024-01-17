@@ -1,8 +1,8 @@
 #### Instruction
 
 * Setup instruction
-    * [Android 12](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/README_ANDROID_12.md)
-    * [Android 13](https://github.com/ieiARMCommunity/wafer-imx8mp/blob/main/README_ANDROID_13.md)
+    * [Android 12](https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/wiki/Android-12)
+    * [Android 13](https://github.com/MayQueenTechCommunity/WAFER-IMX8MP/wiki/Android-13)
  
 ----
 #### Demo Image
